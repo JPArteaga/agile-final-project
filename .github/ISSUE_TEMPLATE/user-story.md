@@ -17,7 +17,7 @@ assignees: ''
  ### Acceptance Criteria  
    
  ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
+ Given [specific context]
+ When [specific action is taken]
+ Then [the specific outcome of action is observed]
  ```
